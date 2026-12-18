@@ -1,4 +1,3 @@
-# student-records
 
 First repo
 

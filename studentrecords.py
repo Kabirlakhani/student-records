@@ -17,9 +17,9 @@ def avge():
         c+=1
     return t/c
 addstud("Kabir",20)
-addstud("simuth",3)
+addstud("simuth",13)
 addstud("ding",13)
-addstud("aashna",10)
+addstud("aashna",0)
 addstud("Kabira",23)
 display()
 print(avge())
